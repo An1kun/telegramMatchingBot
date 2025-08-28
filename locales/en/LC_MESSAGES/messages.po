@@ -1,0 +1,243 @@
+# English translations for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-08-11 23:33+0300\n"
+"PO-Revision-Date: 2025-07-23 00:46+0300\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.13.1\n"
+
+#: GeniusXBot/bot.py:101
+msgid "1. Смотреть анкеты"
+msgstr "1. View profiles"
+
+#: GeniusXBot/bot.py:102
+msgid "2. Заполнить анкету заново"
+msgstr "2. Create a profile again"
+
+#: GeniusXBot/bot.py:143
+msgid "Ты понравился 1 человеку, показать его?"
+msgstr "1 person liked you. Show it?"
+
+#: GeniusXBot/bot.py:144
+msgid "1. Показать."
+msgstr "1. Show."
+
+#: GeniusXBot/bot.py:145
+msgid "2. Не хочу больше никого смотреть."
+msgstr "2. I don't want to watch profiles anymore."
+
+#: GeniusXBot/bot.py:159
+msgid "Кому-то понравилась твоя анкета!"
+msgstr "Someone liked you!"
+
+#: GeniusXBot/bot.py:160
+msgid "Заканчивай с вопросом выше и посмотрим кто это"
+msgstr "Finish with the question above and let's see who it is"
+
+#: GeniusXBot/bot.py:305
+msgid ""
+"Используя бот, ты принимаешь <a href=\"{link}\">пользовательское "
+"соглашение и политику конфиденциальности</a>"
+msgstr ""
+"By using this bot, you accept the <a href=\"{link}\">user agreement and "
+"privacy policy</a>"
+
+#: GeniusXBot/bot.py:311
+msgid "Воспользуйся кнопками"
+msgstr "Use the buttons"
+
+#: GeniusXBot/bot.py:318 GeniusXBot/keyboards.py:101
+#: GeniusXBot/keyboards.py:109
+msgid "✅ Принимаю"
+msgstr "✅ I accept"
+
+#: GeniusXBot/bot.py:321
+msgid "Итак, для начала необходимо заполнить анкету"
+msgstr "So, first you need to fill out your profile"
+
+#: GeniusXBot/bot.py:328 GeniusXBot/bot.py:819
+msgid "Нет такого варианта ответа"
+msgstr "No such option"
+
+#: GeniusXBot/bot.py:351
+msgid "Пожалуйста, введи своё имя"
+msgstr "Please enter your name"
+
+#: GeniusXBot/bot.py:360
+msgid "Пожалуйста, введи свой возраст"
+msgstr "Please enter your age"
+
+#: GeniusXBot/bot.py:366
+msgid "Ошибка. Укажи возраст"
+msgstr "Error. Please enter your age"
+
+#: GeniusXBot/bot.py:371
+msgid "К сожалению, анкету можно создать только с 18-ти лет"
+msgstr ""
+"Unfortunately, you can only create a profile if you are 18 years of age "
+"or older"
+
+#: GeniusXBot/bot.py:379
+msgid "Пожалуйста, загрузи свою фотографию (до 3-х штук)"
+msgstr "Please upload a photo (up to 3)"
+
+#: GeniusXBot/bot.py:388 GeniusXBot/keyboards.py:66
+msgid "Это всё, сохранить фото"
+msgstr "That's all, save the photo"
+
+#: GeniusXBot/bot.py:392
+msgid "Пришли фото"
+msgstr "Please send a photo"
+
+#: GeniusXBot/bot.py:398
+msgid "Фото добавлено – {count} из 3. Ещё одно?"
+msgstr "Photo added - {count} of 3. Another one?"
+
+#: GeniusXBot/bot.py:401
+msgid "Фото добавлено – {count} из 3."
+msgstr "Photo added - {count} of 3."
+
+#: GeniusXBot/bot.py:416
+msgid "Пожалуйста, отправь свою геопозицию (кнопка \"📎\", затем \"Геопозиция\")"
+msgstr "Please send your location (\"📎\" button, then \"Location\")"
+
+#: GeniusXBot/bot.py:429
+msgid ""
+"Если ты используешь Telegram для ПК, тогда ты можешь отправить своё "
+"местоположение с помощью кнопки 📎"
+msgstr ""
+"If you are using Telegram Desktop, then you can upload your geolocation "
+"via 📎 button"
+
+#: GeniusXBot/bot.py:450
+msgid "Пожалуйста, укажи свой пол"
+msgstr "Please indicate your sex (male/female)"
+
+#: GeniusXBot/bot.py:459
+msgid "мужчина"
+msgstr "man"
+
+#: GeniusXBot/bot.py:459
+msgid "девушка"
+msgstr "girl"
+
+#: GeniusXBot/bot.py:461
+msgid "⚠️ Ошибка. Воспользуйся кнопками"
+msgstr "⚠️ Error. Please use the buttons"
+
+#: GeniusXBot/bot.py:506
+msgid "Так выглядит твоя анкета:"
+msgstr "This is what your profile looks like:"
+
+#: GeniusXBot/bot.py:514 GeniusXBot/bot.py:577 GeniusXBot/bot.py:612
+#: GeniusXBot/bot.py:744 GeniusXBot/keyboards.py:46
+msgid "Мужчина"
+msgstr "Man"
+
+#: GeniusXBot/bot.py:514 GeniusXBot/bot.py:577 GeniusXBot/bot.py:612
+#: GeniusXBot/bot.py:744 GeniusXBot/keyboards.py:46
+msgid "Девушка"
+msgstr "Girl"
+
+#: GeniusXBot/bot.py:544
+msgid "💁ℹ️ Для начала заполни анкету"
+msgstr "💁ℹ️ First, fill out your profile"
+
+#: GeniusXBot/bot.py:561
+msgid "Нет доступных анкет или ты уже всё посмотрел"
+msgstr "There are no profiles available or you have already looked at everything"
+
+#: GeniusXBot/bot.py:576
+msgid "км"
+msgstr "km"
+
+#: GeniusXBot/bot.py:659
+msgid "Начинайте общаться: <a href=\"{candidate_url}\">{other_user_name}</a>"
+msgstr "Let's start chatting: <a href=\"{candidate_url}\">{other_user_name}</a>"
+
+#: GeniusXBot/bot.py:672
+msgid ""
+"Взаимная симпатия! Начинайте общаться: <a "
+"href=\"{this_user_url}\">{this_user_name}</a>"
+msgstr ""
+"Mutual sympathy! Let's start chatting: <a "
+"href=\"{this_user_url}\">{this_user_name}</a>"
+
+#: GeniusXBot/bot.py:684
+msgid "Его лайк отклонён"
+msgstr "His like was rejected"
+
+#: GeniusXBot/bot.py:699
+msgid "Ты лайкнул анкету"
+msgstr "You liked the profile"
+
+#: GeniusXBot/bot.py:716
+msgid "Ты дизлайкнул анкету"
+msgstr "You disliked the profile"
+
+#: GeniusXBot/bot.py:736
+msgid "💁ℹ️ У тебя ещё нет анкеты"
+msgstr "💁ℹ️ You don't have a profile yet."
+
+#: GeniusXBot/bot.py:801
+msgid "Правовые документы"
+msgstr "Legal documents"
+
+#: GeniusXBot/keyboards.py:15
+msgid "Нравится?"
+msgstr "Do you like it?"
+
+#: GeniusXBot/keyboards.py:27
+msgid "Выбери действие"
+msgstr "Select an action"
+
+#: GeniusXBot/keyboards.py:35
+msgid "📍 Отправить мои координаты"
+msgstr "📍 Upload my coordinates"
+
+#: GeniusXBot/keyboards.py:57
+msgid "Не получается отправить местоположение?"
+msgstr "Unable to send geolocation?"
+
+#: GeniusXBot/keyboards.py:89
+msgid "Давай начнём 🚀"
+msgstr "Let's get started 🚀"
+
+#: GeniusXBot/handlers/admin/admin.py:30
+msgid "Панель управления"
+msgstr "Control Panel"
+
+#~ msgid "Кому-то понравилась твоя анкета!"
+#~ msgstr "Someone liked you!"
+
+#~ msgid "Заканчивай с вопросом выше и посмотрим кто это"
+#~ msgstr "Finish with the question above and let's see who it is."
+
+#~ msgid "Ты понравился 1 человеку, показать его?"
+#~ msgstr "1 person liked you. Show it?"
+
+#~ msgid "1. Показать."
+#~ msgstr "1. Show."
+
+#~ msgid "2. Не хочу больше никого смотреть."
+#~ msgstr "2. I don't want to watch profiles anymore."
+
+#~ msgid ""
+#~ "Взаимная симпатия! Начинайте общаться: <a "
+#~ "href=\"{this_user_url}\">{this_user_name}</a>"
+#~ msgstr ""
+#~ "Mutual sympathy! Start chatting: <a "
+#~ "href=\"{this_user_url}\">{this_user_name}</a>"
+

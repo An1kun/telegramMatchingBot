@@ -1,0 +1,55 @@
+services:
+  bot:
+    build: ./
+    image: gx-bot
+    container_name: gx-bot
+    restart: unless-stopped
+    environment:
+      DB_URL: "mysql+aiomysql://root:${DB_PASSWORD}@mysql/bot"
+      REDIS_URL: "redis://redis:6379/0"
+    ports:
+      - "5678:5678"  # debugpy port
+    depends_on:
+      redis:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+    volumes:
+      - ./:/bot
+  redis:
+    image: redis:7.4.3-alpine
+    container_name: gx-redis
+    restart: unless-stopped
+    healthcheck:
+      test: redis-cli ping | grep PONG
+      start_interval: 5s
+      start_period: 30s
+      interval: 24h
+      timeout: 5s
+      retries: 3
+    ports:
+      - "6379:6379"
+    volumes:
+      - gx-redis-data:/data
+  mysql:
+    image: mysql:8
+    container_name: gx-mysql
+    restart: unless-stopped
+    environment:
+      - MYSQL_ROOT_PASSWORD=${DB_PASSWORD}
+      - MYSQL_DATABASE=${DB_NAME}
+    healthcheck:
+      test: mysql -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD -e 'SELECT 1' || exit 1
+      start_interval: 5s
+      start_period: 60s
+      interval: 24h
+      timeout: 5s
+      retries: 3
+    ports:
+      - "3306:3306"
+    volumes:
+      - gx-mysql-data:/var/lib/mysql
+
+volumes:
+  gx-mysql-data:
+  gx-redis-data:
